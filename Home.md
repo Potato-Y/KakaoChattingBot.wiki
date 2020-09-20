@@ -18,3 +18,4 @@
 ## 3. 메이플스토리 & 메이플스토리 M
 ## 3-1. 길드 보스 시간 알리미 Ver.1
 ## 3-2. 원정 파티원 모집
+자세한 내용은 [원정 파티원 모집](https://github.com/Potato-Y/KakaoChattingBot/wiki/3-2.-%EC%9B%90%EC%A0%95-%ED%8C%8C%ED%8B%B0%EC%9B%90-%EB%AA%A8%EC%A7%91) 문서를 참고하십시오.
